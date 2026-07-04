@@ -1,0 +1,38 @@
+# ---------- Python Cache ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---------- Virtual Environment ----------
+venv/
+env/
+.venv/
+myans/
+ENV/
+
+# ---------- API Keys (MOST IMPORTANT) ----------
+.env
+*.env
+.env.local
+
+# ---------- Logs & Traces ----------
+*.log
+crewai_traces/
+.traces/
+
+# ---------- Database (if any) ----------
+*.db
+*.sqlite3
+
+# ---------- IDE & OS Files ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ---------- Temp Files ----------
+*.tmp
+*.temp
